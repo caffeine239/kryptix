@@ -3,6 +3,8 @@
 Live Demo:
 https://kryptix.duckdns.org/
 
+USE THIS DROP CODE FOR TESTING: ```https://kryptix.duckdns.org/settings/offers?type=drop&code=BetaTest&currency=sweeps&modal=redeemBonus```
+
 Full Source Code:
 https://square.link/u/OFBkBbB6
 
